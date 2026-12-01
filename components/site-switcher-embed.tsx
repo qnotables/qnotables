@@ -91,7 +91,7 @@ function EmbedPanel({ site, active, learnMoreUrl }: { site: EmbedSite; active: b
               <div className="embed-loading-bar h-full w-1/3 bg-primary" />
             </div>
           )}
-          <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 text-xs">
+          <div className="flex flex-wrap items-center justify-between gap-x-2 px-4 py-0.5 text-xs leading-4">
             <p role="status" className="text-muted-foreground">
               {loaded ? site.label : slow ? `${site.label} is taking longer than expected.` : `Loading ${site.label}…`}
             </p>
