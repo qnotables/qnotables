@@ -11,6 +11,7 @@ import { ContentSidebar } from "@/components/content-sidebar"
 import { LiveStreamButton } from "@/components/live-stream-button"
 import { HomeFeed } from "@/components/home-feed"
 import { SiteSwitcherEmbed } from "@/components/site-switcher-embed"
+import { RumbleLiveStream } from "@/components/rumble-live-stream"
 import { getEmbedLearnMoreUrl } from "@/lib/embed-settings"
 import { getConfiguredRssSources, getNews } from "@/lib/rss"
 import { getAllPosts, getRecentBlogPosts } from "@/lib/blog-posts"
@@ -90,7 +91,9 @@ export default async function Page() {
       <SiteHeader wireStories={wireStories} />
       <TopAd />
 
-      <main className="mx-auto max-w-7xl px-4 py-6 md:px-6 md:py-8">
+      <main className="mx-auto max-w-7xl px-4 pb-6 md:px-6 md:pb-8">
+        <RumbleLiveStream />
+
         {/* Site Switcher Embed */}
         <SiteSwitcherEmbed learnMoreUrl={embedLearnMoreUrl} />
 
