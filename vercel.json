@@ -1,4 +1,9 @@
 {
+  "git": {
+    "deploymentEnabled": {
+      "v0/usaid-research-explorer": false
+    }
+  },
   "crons": [
     {
       "path": "/api/scheduled-publish",

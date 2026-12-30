@@ -9,6 +9,10 @@ __v0_jsx-dev-runtime.ts
 # Environment variables
 .env*.local
 
+# Generated private search corpus
+.usaid-cache/
+*.tsbuildinfo
+
 # Common ignores
 node_modules
 .next/
