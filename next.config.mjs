@@ -3,6 +3,10 @@ import { withEve } from "eve/next"
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
+  outputFileTracingIncludes: {
+    '/research/usaid': ['./.usaid-cache/data-v1.2.sqlite'],
+    '/research/usaid/document/*': ['./.usaid-cache/data-v1.2.sqlite'],
+  },
   typescript: {
     ignoreBuildErrors: true,
   },

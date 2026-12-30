@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/prepare-usaid-data.mjs && next dev",
+    "build": "node scripts/prepare-usaid-data.mjs && next build",
+    "test:usaid": "node scripts/prepare-usaid-data.mjs && node --test scripts/usaid-search.test.mjs",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
