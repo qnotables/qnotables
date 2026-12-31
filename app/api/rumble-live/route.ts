@@ -20,7 +20,24 @@ function findEmbedUrl(html: string) {
   return null
 }
 
+function configuredEmbedUrl() {
+  const value = process.env.RUMBLE_EMBED_URL?.trim()
+  if (!value) return null
+
+  try {
+    const url = new URL(value)
+    if (url.origin !== "https://rumble.com" || url.username || url.password || url.hash) return null
+    if (!/^\/embed\/v[a-z0-9]+\/?$/i.test(url.pathname)) return null
+    return url.href
+  } catch {
+    return null
+  }
+}
+
 export async function GET() {
+  const embedUrl = configuredEmbedUrl()
+  if (embedUrl) return Response.json({ embedUrl })
+
   try {
     const response = await fetch(livePage, {
       next: { revalidate: 60 },
