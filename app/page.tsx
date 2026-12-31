@@ -104,7 +104,10 @@ export default async function Page() {
               <h1 className="stencil text-4xl leading-none text-foreground md:text-6xl">The record, organized.</h1>
               <p className="mt-4 max-w-2xl text-pretty text-base leading-7 text-muted-foreground">Research, reporting, public records, and community discussion brought together for careful review.</p>
             </div>
-            <Link href="/about" className="label-mono inline-flex items-center text-primary underline underline-offset-4">How QNotables works <ArrowUpRight className="ml-2 size-4" aria-hidden="true" /></Link>
+            <div className="flex flex-col items-start gap-4 sm:flex-row lg:shrink-0">
+              <Link href="/research/usaid" className="label-mono inline-flex items-center text-primary underline underline-offset-4">Explore USAID Files <ArrowUpRight className="ml-2 size-4" aria-hidden="true" /></Link>
+              <Link href="/about" className="label-mono inline-flex items-center text-primary underline underline-offset-4">How QNotables works <ArrowUpRight className="ml-2 size-4" aria-hidden="true" /></Link>
+            </div>
           </div>
         </section>
 
