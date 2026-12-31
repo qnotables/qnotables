@@ -35,6 +35,7 @@ const secondaryLinks = [
   { label: "TOWN HALL", href: "/forum" },
   { label: "ARCHIVES", href: "/archives" },
   { label: "RESEARCH", href: "/research/usaid" },
+  { label: "EPSTEIN FILES", href: "/research/epstein" },
   { label: "MY SIGNALS", href: "/account/signals" },
   { label: "ABOUT", href: "/about" },
   { label: "NEW TO Q", href: "/new-to-q" },
